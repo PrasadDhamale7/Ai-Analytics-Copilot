@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.DS_Store
+analytics_report.md
+data/charts_output/
+*_CLEANED.csv
