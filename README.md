@@ -8,6 +8,14 @@ It is built to work on any tabular dataset. The steps do not depend on the subje
 
 The app is descriptive. It helps you understand a dataset and explain it in plain language. It does not make predictions.
 
+## 🌐 Live Demo
+
+Try the app here: **[AI Analytics Copilot (live demo)](https://ai-analytics-copilot-qb69ydqrzyv5arqxzvtqm8.streamlit.app/)**
+
+Upload a CSV or Excel file and follow the steps in order. If the app has been idle, it may take a moment to start.
+
+Please do not upload sensitive or personal data to the public demo.
+
 ## 🎯 Project Objectives
 
 - Show what a file contains before and after cleaning.
@@ -67,7 +75,8 @@ View the cleaned table and download it as CSV.
 - **SQLite (in memory)** – runs the SQL queries on the cleaned data
 - **LLM (Groq API)** – AI insights, explanations and SQL writing
 - **python-dotenv** – reads the API key from a local `.env` file
-- **Git and GitHub** – version control and project hosting
+- **Git and GitHub** – version control
+- **Streamlit Community Cloud** – hosts the live demo
 
 ## 🔄 How It Works
 
@@ -120,14 +129,16 @@ requirements.txt        Packages the app needs
    ```
 
 3. **Add your API key.** Create a file named `.env` in the project folder with this line, replacing the text with your own key:
-GROQ_API_KEY=your_key_here
-Never commit `.env` to GitHub. It is listed in `.gitignore`.
+   ```
+   GROQ_API_KEY=your_key_here
+   ```
+   Never commit `.env` to GitHub. It is listed in `.gitignore`.
 
 4. **Run the app:**
-```bash
-streamlit run app.py
-```
-The app opens in your browser. Upload `data/sample_data.csv`, or any CSV or Excel file of your own.
+   ```bash
+   streamlit run app.py
+   ```
+   The app opens in your browser. Upload `data/sample_data.csv`, or any CSV or Excel file of your own.
 
 ## 🧪 Using the App
 
@@ -157,5 +168,4 @@ The app opens in your browser. Upload `data/sample_data.csv`, or any CSV or Exce
 
 **Project type:** Data Analytics | Streamlit Web App | AI-Assisted Analysis
 
-**Tools:** Python, Pandas, Streamlit, Plotly, SQLite, Groq API, Git, GitHub
-
+**Tools:** Python, Pandas, Streamlit, Plotly, SQLite, Groq API, Git, GitHub, Streamlit Community Cloud
